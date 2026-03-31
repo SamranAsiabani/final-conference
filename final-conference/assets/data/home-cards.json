@@ -1,0 +1,22 @@
+{
+  "tech_subtitle": "Need help? Access our support desk for guidance.",
+  "tech_link": "faq.html#support",
+  "cfp_title": "Call for Papers",
+  "cfp_image": "/assets/uploads/hero-bg.jpg",
+  "cfp_subtitle": "Submit your 300-word abstract by 1 October 2025.",
+  "cfp_link": "cfp.html",
+  "tech_title": "Technical assistance",
+  "tech_image": "/assets/uploads/hero-bg.jpg",
+  "register_subtitle": "Attendance is free – sign up to participate.",
+  "programme_title": "Programme",
+  "register_link": "instructions.html#registration",
+  "main_room_subtitle": "Join the plenary sessions on our BigBlueButton instance.",
+  "main_room_link": "#",
+  "programme_image": "/assets/uploads/hero-bg.jpg",
+  "main_room_title": "Main room",
+  "programme_subtitle": "Explore the workshop timeline and session outlines.",
+  "register_title": "Register",
+  "programme_link": "programme.html",
+  "main_room_image": "/assets/uploads/hero-bg.jpg",
+  "register_image": "/assets/uploads/hero-bg.jpg"
+}

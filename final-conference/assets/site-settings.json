@@ -1,0 +1,16 @@
+{
+  "header_logo": "/assets/custom_logo.png",
+  "footer_logo": "/assets/logo.png",
+  "social": {
+    "twitter": "",
+    "youtube": "",
+    "email": ""
+  },
+  "copyright": "",
+  "bergbau_logo": "/assets/logo_bergbaumuseum_4c-1-.png",
+  "rub_logo": "/assets/rub.png"
+}
+{
+  "hero_abstracts": "/assets/headers/abstracts-pic.jpg",
+  "hero_abstracts_fa": "/assets/headers/abstracts-pic.jpg"
+}

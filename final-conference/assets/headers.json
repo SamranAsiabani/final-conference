@@ -1,0 +1,19 @@
+{
+  "hero_speakers_fa": "/assets/headers/header-speakers.jpg",
+  "hero_programme_fa": "/assets/headers/header-programme.jpg",
+  "hero_home": "/assets/hero-bg.jpg",
+  "hero_cfp": "/assets/headers/header-cfp.jpg",
+  "hero_faq_fa": "/assets/headers/header-faq.jpg",
+  "hero_instructions": "/assets/headers/header-instructions.jpg",
+  "hero_abstracts": "/assets/uploads/abst.jpg",
+  "hero_abstracts_fa": "/assets/uploads/abst.jpg",
+  "hero_instructions_fa": "/assets/headers/header-instructions.jpg",
+  "hero_faq": "/assets/headers/header-faq.jpg",
+  "hero_cfp_fa": "/assets/headers/header-cfp.jpg",
+  "hero_home_fa": "/assets/hero-bg.jpg",
+  "hero_programme": "/assets/headers/header-programme.jpg",
+  "hero_speakers": "/assets/headers/header-speakers.jpg",
+
+  "hero_register": "/assets/header-register.JPG",
+  "hero_register_fa": "/assets/header-register-fa.JPG"
+}

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#054e9c">
+  <meta name="description" content="Programme for the SPP-2176 Final Conference.">
+  <title>Programme · SPP-2176 Final Conference</title>
+  <link href="https://fonts.googleapis.com/css2?family=Linux+Biolinum:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="programme">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <div class="brand-section">
+        <div class="brand-text">
+          <p class="brand-tagline">SPP 2176 –<br>the Iranian Highlands –<br>Final Conference</p>
+        </div>
+        <a class="brand" href="index.html" aria-label="Home">
+          <img class="brand-logo" src="assets/IRH_Logo.svg" alt="The Iranian Highlands logo">
+        </a>
+      </div>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+      </button>
+      <div class="header-panel">
+        <div class="theme-toggle" aria-label="Theme switcher">
+          <button type="button" class="theme-btn" aria-label="Toggle night mode" title="Toggle night mode">🌙</button>
+        </div>
+        <div class="lang-toggle" aria-label="Language switcher">
+          <button class="active" type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="fa">فا</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero page-hero-programme">
+    <div class="page-hero-media" data-hero-media>
+      <img src="assets/spp-final-conference-hero-placeholder.jpg" alt="Programme hero image placeholder">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container page-hero-content" data-hero-content>
+      <div class="page-hero-card">
+        <p class="eyebrow" data-i18n="eyebrow">SPP-2176 · The Iranian Highlands</p>
+        <h1 data-i18n="programmeTitle">Programme</h1>
+        <p class="hero-meta" data-i18n="programmeMeta">Current conference schedule</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="assets/SPP-Schedule-Plakat.pdf" data-i18n="buttonSchedulePdf" target="_blank">Download schedule PDF</a>
+          <a class="button button-secondary" href="instructions.html" data-i18n="buttonInstructions">Read instructions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="main">
+    <section class="section">
+      <div class="container programme-layout">
+        <article class="panel panel-wide reveal">
+          <p class="lead-strip" data-i18n="programmeLead">The schedule below follows the current conference poster and is presented here in a structured reading format.</p>
+          <div id="programme-shell" class="programme-shell"></div>
+        </article>
+        <aside class="panel programme-side reveal">
+          <p class="mini-label" data-i18n="conferenceFacts">Conference facts</p>
+          <dl class="facts-list">
+            <div>
+              <dt data-i18n="labelDate">Date</dt>
+              <dd data-i18n="factDate">7–10 April 2026</dd>
+            </div>
+            <div>
+              <dt data-i18n="labelVenue">Venue</dt>
+              <dd data-i18n="factVenue">Orient-Institut Istanbul</dd>
+            </div>
+            <div>
+              <dt data-i18n="keynoteLabel">Public online keynote</dt>
+              <dd data-i18n="keynoteSpeakerName">Claudia Glatz</dd>
+            </div>
+          </dl>
+          <div class="button-stack">
+            <a class="button button-primary" href="assets/SPP-Schedule-Plakat.pdf" data-i18n="buttonSchedulePdf" target="_blank">Download schedule PDF</a>
+            <a class="button button-secondary" href="instructions.html" data-i18n="buttonInstructions">Read instructions</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="assets/IRH_Logo.svg" alt="The Iranian Highlands logo">
+      </div>
+      <div class="footer-meta">
+        <p data-i18n="footerText">SPP-2176 Final Conference:Resilience and Integration in Premodern Societies</p>
+        <p data-i18n="footerDate">7–10 April 2026 · Orient-Institut Istanbul</p>
+      </div>
+      <div class="footer-actions">
+        <a class="button button-secondary button-small" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'}); return false;" aria-label="Back to top">↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
